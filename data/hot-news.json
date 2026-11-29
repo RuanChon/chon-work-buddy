@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T04:48:39.601Z",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T03:51:23.569Z",
   "sources": [
     {
       "id": "people",
@@ -15,373 +15,346 @@
   ],
   "items": [
     {
-      "id": "72abd7b71c0ff2a5",
+      "id": "a9a986f069e63c51",
       "source": "people",
       "sourceName": "人民网",
       "topic": "综合",
-      "title": "“赣小橙”的兴农路",
-      "url": "http://finance.people.com.cn/n1/2026/1128/c1004-40841979.html",
-      "publishedDate": "2026-11-28"
+      "title": "海南打造新时代对外开放重要门户",
+      "url": "http://finance.people.com.cn/n1/2026/1129/c1004-40842182.html",
+      "publishedDate": "2026-11-29"
     },
     {
-      "id": "57df6464902571c6",
+      "id": "89f5602006651353",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "《习近平的文化情缘》在斯里兰卡主流媒体播出",
-      "url": "https://www.qstheory.cn/20261128/de7213b08a7343b8b9c05be56745f083/c.html",
-      "publishedDate": "2026-11-28"
+      "title": "“合作是深圳的力量之源”",
+      "url": "https://www.qstheory.cn/20261129/5638e693ad7d48b983a2ec6e7a274803/c.html",
+      "publishedDate": "2026-11-29"
     },
     {
-      "id": "71a5c00fe1044a31",
+      "id": "d951e8444d25b9dd",
       "source": "people",
       "sourceName": "人民网",
-      "topic": "时政",
-      "title": "习近平:大国良性互动不是选择题,而是必答题",
-      "url": "http://politics.people.com.cn/n1/2026/1128/c461001-40842059.html",
-      "publishedDate": "2026-11-28"
+      "topic": "综合",
+      "title": "匠心护非遗 文脉续新篇",
+      "url": "http://ent.people.com.cn/n1/2026/1129/c1012-40842179.html",
+      "publishedDate": "2026-11-29"
     },
     {
-      "id": "fdb9b5366556a149",
+      "id": "61473ef56a42378b",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "习近平总书记引领新时代全面推进江河保护治理",
-      "url": "https://www.qstheory.cn/20261128/72fb8520d923450ab5b715e707b0aa67/c.html",
-      "publishedDate": "2026-11-28"
+      "title": "三部门部署开展2026年全国“宪法宣传周”活动",
+      "url": "https://www.qstheory.cn/20261129/09f28b27e9024fba9753a5dae8d5df1a/c.html",
+      "publishedDate": "2026-11-29"
     },
     {
-      "id": "0c06bf887c940c4f",
+      "id": "d36dd66377c80db9",
       "source": "people",
       "sourceName": "人民网",
-      "topic": "时政",
-      "title": "李强主持召开国务院常务会议",
-      "url": "http://politics.people.com.cn/n1/2026/1128/c1024-40841982.html",
-      "publishedDate": "2026-11-28"
+      "topic": "综合",
+      "title": "广东奋力构筑文化创新高地",
+      "url": "http://finance.people.com.cn/n1/2026/1129/c1004-40842181.html",
+      "publishedDate": "2026-11-29"
     },
     {
-      "id": "4731688d24f55ab0",
+      "id": "1cac8e481118afc2",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "突出党的创新理论在党员、干部教育培训中的主课地位",
-      "url": "https://www.qstheory.cn/20261128/9246bd38c8c6470bbe30812a8b6819da/c.html",
-      "publishedDate": "2026-11-28"
+      "title": "第二十八届高交会意向成交金额突破1750亿元",
+      "url": "https://www.qstheory.cn/20261129/a1fd87d85b424278a74b99ffb0166026/c.html",
+      "publishedDate": "2026-11-29"
     },
     {
-      "id": "94cb3f6dd6ac099b",
+      "id": "0c9cee654baf18f9",
       "source": "people",
       "sourceName": "人民网",
       "topic": "综合",
-      "title": "\"创新是深圳的活力所在\"",
-      "url": "http://finance.people.com.cn/n1/2026/1128/c1004-40841978.html",
-      "publishedDate": "2026-11-28"
+      "title": "\"合作是深圳的力量之源\"",
+      "url": "http://finance.people.com.cn/n1/2026/1129/c1004-40842185.html",
+      "publishedDate": "2026-11-29"
     },
     {
-      "id": "1e72ac59e8b9dba2",
+      "id": "75dabe1f75a88de1",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "大额存单个人认购起点下调至10万元",
-      "url": "https://www.qstheory.cn/20261128/9d5fda0253c84f5791331cad50834fbf/c.html",
-      "publishedDate": "2026-11-28"
+      "title": "“南客北上”，“冰雪+”释放消费热动能",
+      "url": "https://www.qstheory.cn/20261129/6b2acfaf9a2c473a9da449ad10b3a70f/c.html",
+      "publishedDate": "2026-11-29"
     },
     {
-      "id": "01676f90850c14da",
+      "id": "c597f1b0ce0a755c",
       "source": "people",
       "sourceName": "人民网",
       "topic": "综合",
-      "title": "全国一盘棋里的巨大潜能",
-      "url": "http://finance.people.com.cn/n1/2026/1128/c1004-40841990.html",
-      "publishedDate": "2026-11-28"
+      "title": "一场深刻变革背后的绿色动能",
+      "url": "http://finance.people.com.cn/n1/2026/1129/c1004-40842193.html",
+      "publishedDate": "2026-11-29"
     },
     {
-      "id": "7aad851ddfe816fd",
+      "id": "559f74e7774fe41d",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "市场监管总局集中约谈15家电动自行车企业",
-      "url": "https://www.qstheory.cn/20261128/ea497ec8c3f248cb9fdbee599a20d374/c.html",
-      "publishedDate": "2026-11-28"
+      "title": "神舟二十三号和神舟二十四号航天员完成在轨交接",
+      "url": "https://www.qstheory.cn/20261129/32c04d1b9f584c798ea4ad137c5106f5/c.html",
+      "publishedDate": "2026-11-29"
     },
     {
-      "id": "0f888df06f5b727e",
+      "id": "c9786d8551789cb1",
       "source": "people",
       "sourceName": "人民网",
       "topic": "综合",
-      "title": "企业利润\"晴雨表\",一幅动能转换\"透视图\"",
-      "url": "http://finance.people.com.cn/n1/2026/1128/c1004-40842003.html",
-      "publishedDate": "2026-11-28"
+      "title": "浙江宁波不断塑造外贸发展新优势",
+      "url": "http://finance.people.com.cn/n1/2026/1129/c1004-40842183.html",
+      "publishedDate": "2026-11-29"
     },
     {
-      "id": "bad5738909420e29",
+      "id": "81c1f7e671105c33",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "11个部门联合公布应用规定 支持不同数字身份间互通互认",
-      "url": "https://www.qstheory.cn/20261128/45b75dc341784d3d9ec847c8b8d0ac50/c.html",
-      "publishedDate": "2026-11-28"
+      "title": "我国探索全生命周期城市更新规划设计新路径",
+      "url": "https://www.qstheory.cn/20261129/6ea64a6f040b4a0d9ffdfcbe5d02bc04/c.html",
+      "publishedDate": "2026-11-29"
     },
     {
-      "id": "dbfa1ee39206ad75",
+      "id": "a2705173fc6ed0f7",
       "source": "people",
       "sourceName": "人民网",
       "topic": "时政",
-      "title": "以全面从严治党新成效护航高质量发展",
-      "url": "http://politics.people.com.cn/n1/2026/1128/c461001-40841997.html",
-      "publishedDate": "2026-11-28"
+      "title": "中国为全球贡献\"发展红利\"",
+      "url": "http://opinion.people.com.cn/n1/2026/1129/c461529-40842186.html",
+      "publishedDate": "2026-11-29"
     },
     {
-      "id": "3165832bc27969a4",
+      "id": "ebf6b76ce3644eef",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "我国发布地球大模型引擎SUICE V0.1版",
-      "url": "https://www.qstheory.cn/20261128/f461202aee0d4b1385bc5c741c5da94c/c.html",
-      "publishedDate": "2026-11-28"
+      "title": "2027国考今日开考：345万人报名过审，报录比97：1",
+      "url": "https://www.qstheory.cn/20261129/5c6a5bce083445aa95142e6aa7fc3139/c.html",
+      "publishedDate": "2026-11-29"
     },
     {
-      "id": "9d1dac1ba323465e",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "科威特召见伊朗大使 抗议伊朗“持续袭击”",
-      "url": "http://world.people.com.cn/n1/2026/1128/c1002-40842020.html",
-      "publishedDate": "2026-11-28"
-    },
-    {
-      "id": "99fc61fef1850a3c",
-      "source": "qiushi",
-      "sourceName": "求是网",
-      "topic": "时政",
-      "title": "中国工商界呼吁美方撤回拟议加税措施",
-      "url": "https://www.qstheory.cn/20261128/ff3664f448b04e41b57541ea50a4eac8/c.html",
-      "publishedDate": "2026-11-28"
-    },
-    {
-      "id": "09bfaf177c77ff83",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "芬兰总统：愿同中方共同推动两国关系发展并加强国际协作",
-      "url": "http://world.people.com.cn/n1/2026/1128/c1002-40842019.html",
-      "publishedDate": "2026-11-28"
-    },
-    {
-      "id": "e95b3f269319338f",
-      "source": "qiushi",
-      "sourceName": "求是网",
-      "topic": "时政",
-      "title": "生态环境部已公布190个美丽河湖优秀案例",
-      "url": "https://www.qstheory.cn/20261128/2fdb6a65dde0432d94dd0a63a38b98ec/c.html",
-      "publishedDate": "2026-11-28"
-    },
-    {
-      "id": "c25f77cb4a4365ec",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "西班牙加那利群岛附近一艘载有近百人的移民船获救",
-      "url": "http://world.people.com.cn/n1/2026/1128/c1002-40842021.html",
-      "publishedDate": "2026-11-28"
-    },
-    {
-      "id": "e124cad8fb49f8a0",
-      "source": "qiushi",
-      "sourceName": "求是网",
-      "topic": "时政",
-      "title": "国常会新部署释放明确稳市信号",
-      "url": "https://www.qstheory.cn/20261128/e698a781dca84663bd2859565bd35a1a/c.html",
-      "publishedDate": "2026-11-28"
-    },
-    {
-      "id": "c31d4b2ca9ee3137",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "巢马高铁正式开通运营",
-      "url": "http://pic.people.com.cn/n1/2026/1128/c1016-40842108.html",
-      "publishedDate": "2026-11-28"
-    },
-    {
-      "id": "9f6533947f2f18bb",
-      "source": "qiushi",
-      "sourceName": "求是网",
-      "topic": "时政",
-      "title": "持续高质量推进党内法规制度建设",
-      "url": "https://www.qstheory.cn/20261128/11588e7f1d6a4b8080472a602fc2506b/c.html",
-      "publishedDate": "2026-11-28"
-    },
-    {
-      "id": "7f260d26ba042305",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "好品中国｜这个冬天，“橙”意满满",
-      "url": "http://jx.people.com.cn/n2/2026/1128/c186330-41763737.html",
-      "publishedDate": "2026-11-28"
-    },
-    {
-      "id": "bbd6a9a70c331261",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "河南孟州：滩区生态美 飞鸟伴晚霞",
-      "url": "http://pic.people.com.cn/n1/2026/1128/c1016-40842120.html",
-      "publishedDate": "2026-11-28"
-    },
-    {
-      "id": "9b4f8003c300e5fa",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "行进中国｜百年青砖飘出“新”茶香",
-      "url": "http://hb.people.com.cn/n2/2026/1128/c194063-41763562.html",
-      "publishedDate": "2026-11-28"
-    },
-    {
-      "id": "f9084f8c5454886e",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "“三圈协同”优化城市空间布局",
-      "url": "http://theory.people.com.cn/n1/2026/1128/c40531-40842083.html",
-      "publishedDate": "2026-11-28"
-    },
-    {
-      "id": "40bf9b305e2f89a4",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "吉林省管干部任职前公示公告",
-      "url": "http://renshi.people.com.cn/n1/2026/1128/c139617-40842070.html",
-      "publishedDate": "2026-11-28"
-    },
-    {
-      "id": "7959cfd294eeb49f",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "护航重大项目廉洁高效建设",
-      "url": "http://fanfu.people.com.cn/n1/2026/1128/c64371-40842073.html",
-      "publishedDate": "2026-11-28"
-    },
-    {
-      "id": "09f4c9b5e23d31ef",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "红二、红六军团乌蒙山回旋战",
-      "url": "http://cpc.people.com.cn/n1/2026/1128/c443712-40842090.html",
-      "publishedDate": "2026-11-28"
-    },
-    {
-      "id": "c3a522b7b5dad744",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "时政",
-      "title": "陈文清访问奥地利",
-      "url": "http://politics.people.com.cn/n1/2026/1128/c1001-40841988.html",
-      "publishedDate": "2026-11-28"
-    },
-    {
-      "id": "e276f5ad3c884768",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "时政",
-      "title": "国务院任免国家工作人员",
-      "url": "http://politics.people.com.cn/n1/2026/1128/c1001-40841998.html",
-      "publishedDate": "2026-11-28"
-    },
-    {
-      "id": "e4552758ab4264a4",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "时政",
-      "title": "《党校公开课（中国故事）》上线播出",
-      "url": "http://politics.people.com.cn/n1/2026/1128/c461001-40842005.html",
-      "publishedDate": "2026-11-28"
-    },
-    {
-      "id": "f767d11eae31798c",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "11个部门联合公布应用规定支持不同数字身份间互通互认",
-      "url": "http://finance.people.com.cn/n1/2026/1128/c1004-40841996.html",
-      "publishedDate": "2026-11-28"
-    },
-    {
-      "id": "17f581a3b8f50d22",
+      "id": "e7afab3d80ecacd7",
       "source": "people",
       "sourceName": "人民网",
       "topic": "社会",
-      "title": "五部门部署家庭友好型工作场所建设",
-      "url": "http://society.people.com.cn/n1/2026/1128/c1008-40842006.html",
-      "publishedDate": "2026-11-28"
+      "title": "巡河日记里的绿水青山",
+      "url": "http://society.people.com.cn/n1/2026/1129/c1008-40842199.html",
+      "publishedDate": "2026-11-29"
     },
     {
-      "id": "4ffb082827a93afa",
+      "id": "d5849e1fa18d87a2",
+      "source": "qiushi",
+      "sourceName": "求是网",
+      "topic": "时政",
+      "title": "我国首次发现南方猛犸象完整头骨化石",
+      "url": "https://www.qstheory.cn/20261129/319f2a7a54314b3e9498dd6d1355d446/c.html",
+      "publishedDate": "2026-11-29"
+    },
+    {
+      "id": "3f42f6c0f9cf43c0",
       "source": "people",
       "sourceName": "人民网",
       "topic": "综合",
-      "title": "《大额存单管理办法》公布个人认购起点下调至10万元",
-      "url": "http://finance.people.com.cn/n1/2026/1128/c1004-40841975.html",
-      "publishedDate": "2026-11-28"
+      "title": "2027国考今日开考:345万人报名过审,报录比97:1",
+      "url": "http://edu.people.com.cn/n1/2026/1129/c1006-40842246.html",
+      "publishedDate": "2026-11-29"
     },
     {
-      "id": "e3ec9768cbd7c122",
+      "id": "f3190bc9e5ee1234",
+      "source": "qiushi",
+      "sourceName": "求是网",
+      "topic": "时政",
+      "title": "我国大部持续偏暖江南多地或暖到破纪录 新疆北部仍多降雪",
+      "url": "https://www.qstheory.cn/20261129/49e4320570a34ce9b2472ceec394545c/c.html",
+      "publishedDate": "2026-11-29"
+    },
+    {
+      "id": "be671e670c04f668",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "美国大洛杉矶地区发生5级地震及数十次余震",
+      "url": "http://world.people.com.cn/n1/2026/1129/c1002-40842361.html",
+      "publishedDate": "2026-11-29"
+    },
+    {
+      "id": "4de8da94d68263a3",
+      "source": "qiushi",
+      "sourceName": "求是网",
+      "topic": "时政",
+      "title": "我国扩大有效投资潜力巨大",
+      "url": "https://www.qstheory.cn/20261129/9d242661553f4f5787f0425549d0384a/c.html",
+      "publishedDate": "2026-11-29"
+    },
+    {
+      "id": "4a41c1e1d18fd94c",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "第五届中国与墨西哥大学校长论坛在墨举行",
+      "url": "http://world.people.com.cn/n1/2026/1129/c1002-40842216.html",
+      "publishedDate": "2026-11-29"
+    },
+    {
+      "id": "562735f334b9dabd",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "以媒称美方正施压以色列落实加沙停火协议",
+      "url": "http://world.people.com.cn/n1/2026/1129/c1002-40842215.html",
+      "publishedDate": "2026-11-29"
+    },
+    {
+      "id": "c2c981aa768df6d1",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "伊朗海军司令：伊军事行动最终目标是将美国逐出西亚",
+      "url": "http://world.people.com.cn/n1/2026/1129/c1002-40842213.html",
+      "publishedDate": "2026-11-29"
+    },
+    {
+      "id": "2015eb756b43f601",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "重庆：无人机灯光秀精彩上演",
+      "url": "http://pic.people.com.cn/n1/2026/1129/c1016-40842355.html",
+      "publishedDate": "2026-11-29"
+    },
+    {
+      "id": "a22905e612520edd",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "安徽芜湖：长江货运船舶往来穿梭",
+      "url": "http://pic.people.com.cn/n1/2026/1129/c1016-40842351.html",
+      "publishedDate": "2026-11-29"
+    },
+    {
+      "id": "540e6325afcc7ed1",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "浙江金华：兰溪—广东纺织品货运专列首发",
+      "url": "http://pic.people.com.cn/n1/2026/1129/c1016-40842349.html",
+      "publishedDate": "2026-11-29"
+    },
+    {
+      "id": "732456155a28162e",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "江苏无锡：世界最高输电铁塔首次开展检修",
+      "url": "http://pic.people.com.cn/n1/2026/1129/c1016-40842348.html",
+      "publishedDate": "2026-11-29"
+    },
+    {
+      "id": "c7bed41c3f5a9c5c",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "以马克思主义学风锤炼党性",
+      "url": "http://theory.people.com.cn/n1/2026/1129/c40531-40842248.html",
+      "publishedDate": "2026-11-29"
+    },
+    {
+      "id": "133b6ace8903e4c7",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "增强健康服务均衡性可及性",
+      "url": "http://theory.people.com.cn/n1/2026/1129/c40531-40842239.html",
+      "publishedDate": "2026-11-29"
+    },
+    {
+      "id": "c0fb0c2e03b90664",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "让实干者有为 让担当者有位",
+      "url": "http://fanfu.people.com.cn/n1/2026/1129/c64371-40842252.html",
+      "publishedDate": "2026-11-29"
+    },
+    {
+      "id": "8241dd8f2c86b4c0",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "以案为鉴筑牢思想防线",
+      "url": "http://fanfu.people.com.cn/n1/2026/1129/c64371-40842251.html",
+      "publishedDate": "2026-11-29"
+    },
+    {
+      "id": "f83b2fd68f3aaaa6",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "讲忠信，夯实立身根基",
+      "url": "http://cpc.people.com.cn/n1/2026/1129/c443712-40842250.html",
+      "publishedDate": "2026-11-29"
+    },
+    {
+      "id": "e904a7bdc9b71ea3",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "2026“看中国 听世界”论坛​：共绘发展合作新图景",
+      "url": "http://world.people.com.cn/n1/2026/1129/c1002-40842189.html",
+      "publishedDate": "2026-11-29"
+    },
+    {
+      "id": "6dd47919196bf67d",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "社会",
+      "title": "中央社会工作部、中国志愿服务联合会在京召开座谈会",
+      "url": "http://society.people.com.cn/n1/2026/1129/c1008-40842201.html",
+      "publishedDate": "2026-11-29"
+    },
+    {
+      "id": "1409b0bcd5cca36e",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "巴基斯坦总理与巴航天员天地通话并问候中国航天员",
+      "url": "http://world.people.com.cn/n1/2026/1129/c1002-40842172.html",
+      "publishedDate": "2026-11-29"
+    },
+    {
+      "id": "a1a41dc677a5fbd1",
       "source": "people",
       "sourceName": "人民网",
       "topic": "时政",
-      "title": "信长星当选中共江苏省委书记",
-      "url": "http://politics.people.com.cn/n1/2026/1128/c1001-40841999.html",
-      "publishedDate": "2026-11-28"
+      "title": "休戚与共 血脉相连——西藏推进中华民族共同体建设综述",
+      "url": "http://politics.people.com.cn/n1/2026/1129/c461001-40842173.html",
+      "publishedDate": "2026-11-29"
     },
     {
-      "id": "b56d9018a069d642",
+      "id": "7ff5f6fb09f88551",
       "source": "people",
       "sourceName": "人民网",
       "topic": "综合",
-      "title": "前10月规上工业企业利润同比增长16.0%",
-      "url": "http://finance.people.com.cn/n1/2026/1128/c1004-40841980.html",
-      "publishedDate": "2026-11-28"
+      "title": "国台办发言人就台湾地区“九合一”选举结果答记者问",
+      "url": "http://tw.people.com.cn/n1/2026/1129/c14657-40842342.html",
+      "publishedDate": "2026-11-29"
     },
     {
-      "id": "9256558f3d8864fe",
+      "id": "322e6a099947c2dd",
       "source": "people",
       "sourceName": "人民网",
       "topic": "综合",
-      "title": "工业领域新动能不断壮大",
-      "url": "http://finance.people.com.cn/n1/2026/1128/c1004-40841974.html",
-      "publishedDate": "2026-11-28"
-    },
-    {
-      "id": "8dc1a34cd915136e",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "10月中国外汇市场成交超25万亿元",
-      "url": "http://finance.people.com.cn/n1/2026/1128/c1004-40841972.html",
-      "publishedDate": "2026-11-28"
-    },
-    {
-      "id": "aec0b52a4c7efc18",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "全球交易规模最大的绿电大市场开市",
-      "url": "http://finance.people.com.cn/n1/2026/1128/c1004-40841995.html",
-      "publishedDate": "2026-11-28"
-    },
-    {
-      "id": "1c7f7865121c8d36",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "时政",
-      "title": "2026世界市长对话：携手共建现代化人民城市",
-      "url": "http://politics.people.com.cn/n1/2026/1128/c461001-40841984.html",
-      "publishedDate": "2026-11-28"
+      "title": "前10月全国社会物流总额同比增长4.8%",
+      "url": "http://finance.people.com.cn/n1/2026/1129/c1004-40842184.html",
+      "publishedDate": "2026-11-29"
     }
   ],
   "errors": []
