@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T04:21:36.234Z",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T11:58:08.771Z",
   "sources": [
     {
       "id": "people",
@@ -15,337 +15,364 @@
   ],
   "items": [
     {
-      "id": "0df2ede4e214210a",
+      "id": "1d345bc3924cd80f",
       "source": "people",
       "sourceName": "人民网",
       "topic": "时政",
-      "title": "把法律交给人民 让法治深入人心",
-      "url": "http://politics.people.com.cn/n1/2026/1130/c461001-40842459.html",
-      "publishedDate": "2026-11-30"
+      "title": "中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话",
+      "url": "http://politics.people.com.cn/n1/2026/1201/c1024-40843862.html",
+      "publishedDate": "2026-12-01"
     },
     {
-      "id": "4557504aebaa04b7",
+      "id": "600c82c7479a25e7",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "时政",
+      "title": "总书记走进百姓家|人民的生活一定会越来越幸福",
+      "url": "http://politics.people.com.cn/n1/2026/1201/c461001-40843874.html",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "id": "5fb517506f8dcb9f",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
-      "url": "https://www.qstheory.cn/20261130/bd62268376ee49658eb84aa86b516266/c.html",
-      "publishedDate": "2026-11-30"
+      "title": "习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表",
+      "url": "https://www.qstheory.cn/20261201/099d9972e9bd4287a1d7b4fe5e226387/c.html",
+      "publishedDate": "2026-12-01"
     },
     {
-      "id": "2896982966334064",
+      "id": "457267d86de82b06",
       "source": "people",
       "sourceName": "人民网",
       "topic": "时政",
-      "title": "厚植全民法治信仰 筑牢法治中国根基",
-      "url": "http://politics.people.com.cn/n1/2026/1130/c461001-40842898.html",
-      "publishedDate": "2026-11-30"
+      "title": "王沪宁会见台企联第七届会员代表大会代表",
+      "url": "http://politics.people.com.cn/n1/2026/1201/c1024-40843911.html",
+      "publishedDate": "2026-12-01"
     },
     {
-      "id": "6434c2f4f8c850b7",
+      "id": "443d41a23348e008",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "《习近平的文化情缘》（土耳其语版）在土耳其主流媒体播出",
-      "url": "https://www.qstheory.cn/20261130/d4c4cb017e1e4a249f0f619eea08ca3e/c.html",
-      "publishedDate": "2026-11-30"
+      "title": "习近平：在纪念朱德同志诞辰140周年座谈会上的讲话",
+      "url": "https://www.qstheory.cn/20261201/f1b4c1551b414a0888ceee819b18eafa/c.html",
+      "publishedDate": "2026-12-01"
     },
     {
-      "id": "f51dabe2518828fb",
+      "id": "60120f2e41b2ab63",
       "source": "people",
       "sourceName": "人民网",
-      "topic": "综合",
-      "title": "人民日报头版关注:从三张表看开放新图景",
-      "url": "http://finance.people.com.cn/n1/2026/1130/c1004-40842462.html",
-      "publishedDate": "2026-11-30"
+      "topic": "时政",
+      "title": "《关于恢复和弘扬人民军队优良传统的意见》印发",
+      "url": "http://politics.people.com.cn/n1/2026/1201/c1001-40843929.html",
+      "publishedDate": "2026-12-01"
     },
     {
-      "id": "66ec0dc6bb3622ee",
+      "id": "84649635b55b1adb",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "习近平文化思想引领非物质文化遗产保护传承谱写新篇章",
-      "url": "https://www.qstheory.cn/20261130/b3b9f500eb034bc0a1f397b0faea569d/c.html",
-      "publishedDate": "2026-11-30"
+      "title": "以慎微抓早筑牢新时代作风建设根基",
+      "url": "https://www.qstheory.cn/20261201/2a5173114fc741a3ba227af86994dfa1/c.html",
+      "publishedDate": "2026-12-01"
     },
     {
-      "id": "309ad860f8fa18fc",
+      "id": "395ae8bca83fa025",
       "source": "people",
       "sourceName": "人民网",
       "topic": "时政",
-      "title": "全方位夯实国家粮食安全根基",
-      "url": "http://politics.people.com.cn/n1/2026/1130/c461001-40842483.html",
-      "publishedDate": "2026-11-30"
+      "title": "提高党内民主质量",
+      "url": "http://opinion.people.com.cn/n1/2026/1201/c461530-40843299.html",
+      "publishedDate": "2026-12-01"
     },
     {
-      "id": "b977995031ffc455",
+      "id": "0f7d4558bada8a51",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "让法治精神春风化雨深入人心",
-      "url": "https://www.qstheory.cn/20261130/f377610d92054a5282cf3de7df214bd8/c.html",
-      "publishedDate": "2026-11-30"
+      "title": "让非物质文化遗产绽放出更加迷人的光彩",
+      "url": "https://www.qstheory.cn/20261201/3616b324d70041fabe42c3a01d0988f0/c.html",
+      "publishedDate": "2026-12-01"
     },
     {
-      "id": "6076103d70fa2fd3",
+      "id": "d8042a1de01574c5",
       "source": "people",
       "sourceName": "人民网",
       "topic": "时政",
-      "title": "坚持和加强党中央集中统一领导",
-      "url": "http://opinion.people.com.cn/n1/2026/1130/c461530-40842488.html",
-      "publishedDate": "2026-11-30"
+      "title": "同心致远,共赴中国—东盟\"3.0之约\"",
+      "url": "http://opinion.people.com.cn/n1/2026/1201/c461529-40843279.html",
+      "publishedDate": "2026-12-01"
     },
     {
-      "id": "0608034902d0d398",
+      "id": "65cc18515afd38fa",
       "source": "people",
       "sourceName": "人民网",
-      "topic": "综合",
-      "title": "中国共产党如何引领中国创造发展奇迹",
-      "url": "http://world.people.com.cn/n1/2026/1130/c1002-40842476.html",
-      "publishedDate": "2026-11-30"
+      "topic": "时政",
+      "title": "推动高质量共建\"一带一路\"取得新成效",
+      "url": "http://politics.people.com.cn/n1/2026/1201/c461001-40843296.html",
+      "publishedDate": "2026-12-01"
     },
     {
-      "id": "e6f063b66e3ec54f",
+      "id": "057c8815102cd3a4",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "深刻把握“坚持依规治党”的原则",
-      "url": "https://www.qstheory.cn/20261130/1322a29db3a347ac8d9bf6267bd3c45f/c.html",
-      "publishedDate": "2026-11-30"
+      "title": "奋力建设新时代“记者之家”",
+      "url": "https://www.qstheory.cn/20261201/c09f7054289244978a0444c4109ccf4e/c.html",
+      "publishedDate": "2026-12-01"
     },
     {
-      "id": "f1287ec179c507f6",
+      "id": "5091aa95b6c24e3b",
       "source": "people",
       "sourceName": "人民网",
       "topic": "综合",
-      "title": "10年来累计清理河湖库\"四乱\"问题31.5万个",
-      "url": "http://env.people.com.cn/n1/2026/1130/c1010-40842923.html",
-      "publishedDate": "2026-11-30"
+      "title": "房地产地方债,风险防线更牢",
+      "url": "http://finance.people.com.cn/n1/2026/1201/c1004-40843267.html",
+      "publishedDate": "2026-12-01"
     },
     {
-      "id": "9e7b0ebfb33fd806",
+      "id": "ec80f1906c621585",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "文化走出去的最终指向是什么？",
-      "url": "https://www.qstheory.cn/20261130/8871ce13fb9b4d669a41e6abd420b028/c.html",
-      "publishedDate": "2026-11-30"
+      "title": "前三季度4.6%，这个增速怎么看？",
+      "url": "https://www.qstheory.cn/20261201/62041ded63ae4c90b06052ccbca184f3/c.html",
+      "publishedDate": "2026-12-01"
     },
     {
-      "id": "775b20fe6407cff4",
+      "id": "ca1f2f1ebb1579cc",
       "source": "people",
       "sourceName": "人民网",
       "topic": "综合",
-      "title": "返回舱成功着陆 首次中外航天员联合飞行顺利完成",
-      "url": "http://finance.people.com.cn/n1/2026/1130/c1004-40842528.html",
-      "publishedDate": "2026-11-30"
+      "title": "五味通四海 \"中餐\"列入人类非遗代表作名录",
+      "url": "http://ent.people.com.cn/n1/2026/1201/c1012-40843930.html",
+      "publishedDate": "2026-12-01"
     },
     {
-      "id": "4c125edda7d8a079",
+      "id": "14358dee0d5b5015",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "文化如何更好走出去？",
-      "url": "https://www.qstheory.cn/20261130/d8d715c4d9fa4fadaa2089b13f2f3352/c.html",
-      "publishedDate": "2026-11-30"
+      "title": "3.0版将生效 中国与东盟经贸合作向规则协同跃升",
+      "url": "https://www.qstheory.cn/20261201/103307ed592a421badd0e33011529b9a/c.html",
+      "publishedDate": "2026-12-01"
     },
     {
-      "id": "b1344d42ab793d38",
+      "id": "0f7540e65dee199c",
       "source": "people",
       "sourceName": "人民网",
       "topic": "综合",
-      "title": "高质量发展故事汇|书写亚太共同体建设新篇章",
-      "url": "http://finance.people.com.cn/n1/2026/1130/c1004-40842491.html",
-      "publishedDate": "2026-11-30"
+      "title": "12月5日起中国内地航线燃油附加费将调整",
+      "url": "http://finance.people.com.cn/n1/2026/1201/c1004-40843912.html",
+      "publishedDate": "2026-12-01"
     },
     {
-      "id": "d1557f12b3e8fb98",
+      "id": "04a0260f8fa39fc7",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "文化走出去，拿什么走？",
-      "url": "https://www.qstheory.cn/20261130/32547493ef9c43f2b960d4d528b6c9df/c.html",
-      "publishedDate": "2026-11-30"
+      "title": "2026中国企业500强揭晓 创新驱动发展更显著",
+      "url": "https://www.qstheory.cn/20261201/154397519e5b44c8b964fe72ffc5c8d9/c.html",
+      "publishedDate": "2026-12-01"
     },
     {
-      "id": "7e7bf0d552d40680",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "联合国教科文组织第21届非遗大会开幕",
-      "url": "http://world.people.com.cn/n1/2026/1130/c1002-40842922.html",
-      "publishedDate": "2026-11-30"
-    },
-    {
-      "id": "31771667534b24ec",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "利比亚召回驻乌克兰大使就乌袭击利港口进行磋商",
-      "url": "http://world.people.com.cn/n1/2026/1130/c1002-40842927.html",
-      "publishedDate": "2026-11-30"
-    },
-    {
-      "id": "eaa425c8d540ed58",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "厦门航空开通至埃塞俄比亚航线",
-      "url": "http://world.people.com.cn/n1/2026/1130/c1002-40842448.html",
-      "publishedDate": "2026-11-30"
-    },
-    {
-      "id": "c25a50ea5e2fe81a",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "神舟二十三号载人飞船返回舱成功着陆",
-      "url": "http://pic.people.com.cn/n1/2026/1130/c1016-40842641.html",
-      "publishedDate": "2026-11-30"
-    },
-    {
-      "id": "e535a094d0d5baf6",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "河南周口：菜心迎丰收",
-      "url": "http://pic.people.com.cn/n1/2026/1130/c1016-40842762.html",
-      "publishedDate": "2026-11-30"
-    },
-    {
-      "id": "189f78c350c99e1a",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "一人守一湾 众人护一河",
-      "url": "http://pic.people.com.cn/n1/2026/1130/c1016-40842837.html",
-      "publishedDate": "2026-11-30"
-    },
-    {
-      "id": "01b41523f8dda7c8",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "合武高铁六安北站站房混凝土主体结构封顶",
-      "url": "http://pic.people.com.cn/n1/2026/1130/c1016-40842636.html",
-      "publishedDate": "2026-11-30"
-    },
-    {
-      "id": "a5c6222e2f57ea62",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "南浔古镇冬景旖旎 如画风光醉游人",
-      "url": "http://pic.people.com.cn/n1/2026/1130/c1016-40842822.html",
-      "publishedDate": "2026-11-30"
-    },
-    {
-      "id": "bc80f8e47b485df0",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "一场聚焦“一把手”监督的蹲点调研",
-      "url": "http://fanfu.people.com.cn/n1/2026/1130/c64371-40842700.html",
-      "publishedDate": "2026-11-30"
-    },
-    {
-      "id": "ee3eac99f2e67bca",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "选人用人既要选好又要管好",
-      "url": "http://dangjian.people.com.cn/n1/2026/1130/c117092-40842729.html",
-      "publishedDate": "2026-11-30"
-    },
-    {
-      "id": "6984c3289734b79c",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "甘肃发布一批干部任免",
-      "url": "http://renshi.people.com.cn/n1/2026/1130/c139617-40842725.html",
-      "publishedDate": "2026-11-30"
-    },
-    {
-      "id": "6473d1cf4f54fd0e",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "忠堡战斗：在运动中捕捉战机",
-      "url": "http://cpc.people.com.cn/n1/2026/1130/c443712-40842710.html",
-      "publishedDate": "2026-11-30"
-    },
-    {
-      "id": "1990705cb619a443",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "朝鲜劳动党总书记、国务委员长金正恩将访华",
-      "url": "http://world.people.com.cn/n1/2026/1130/c1002-40842857.html",
-      "publishedDate": "2026-11-30"
-    },
-    {
-      "id": "e638953bd4905120",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "时政",
-      "title": "刘国中在山东调研时强调 扎实做好冬季农业生产工作",
-      "url": "http://politics.people.com.cn/n1/2026/1130/c1001-40842465.html",
-      "publishedDate": "2026-11-30"
-    },
-    {
-      "id": "df0f4bb976429420",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "时政",
-      "title": "罗文当选中共河北省委书记",
-      "url": "http://politics.people.com.cn/n1/2026/1130/c461001-40842466.html",
-      "publishedDate": "2026-11-30"
-    },
-    {
-      "id": "80c3d671a0f51fd9",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "时政",
-      "title": "王志军当选中共湖南省委书记",
-      "url": "http://politics.people.com.cn/n1/2026/1130/c461001-40842468.html",
-      "publishedDate": "2026-11-30"
-    },
-    {
-      "id": "f791684bd5842161",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "时政",
-      "title": "赵龙当选中共福建省委书记",
-      "url": "http://politics.people.com.cn/n1/2026/1130/c461001-40842467.html",
-      "publishedDate": "2026-11-30"
-    },
-    {
-      "id": "df902ca08aa37b4a",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "时政",
-      "title": "莫高义当选中共云南省委书记",
-      "url": "http://politics.people.com.cn/n1/2026/1130/c461001-40842469.html",
-      "publishedDate": "2026-11-30"
-    },
-    {
-      "id": "b2639b9459ed0a4b",
+      "id": "10f7c0b9cc47a8c2",
       "source": "people",
       "sourceName": "人民网",
       "topic": "社会",
-      "title": "2026年全国“宪法宣传周”活动12月1日启动",
-      "url": "http://society.people.com.cn/n1/2026/1130/c1008-40842477.html",
-      "publishedDate": "2026-11-30"
+      "title": "铁路部门优化客运电子发票服务",
+      "url": "http://society.people.com.cn/n1/2026/1201/c1008-40843895.html",
+      "publishedDate": "2026-12-01"
     },
     {
-      "id": "abb5708f260f1fde",
+      "id": "c9a122aa0dc4e7f3",
+      "source": "qiushi",
+      "sourceName": "求是网",
+      "topic": "时政",
+      "title": "我国对部分腿式机器人相关物项实施出口管制",
+      "url": "https://www.qstheory.cn/20261201/b4b59c16be9449d8b770f5d43d0d664b/c.html",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "id": "b6abc4ef2d536af5",
       "source": "people",
       "sourceName": "人民网",
       "topic": "综合",
-      "title": "大力弘扬“两弹一星”精神 奋进科技强国新征程",
-      "url": "http://finance.people.com.cn/n1/2026/1130/c1004-40842492.html",
-      "publishedDate": "2026-11-30"
+      "title": "“雪龙”号抵达中山站陆缘冰区开始卸货",
+      "url": "http://finance.people.com.cn/n1/2026/1201/c1004-40843833.html",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "id": "e5ccd89c647112d7",
+      "source": "qiushi",
+      "sourceName": "求是网",
+      "topic": "时政",
+      "title": "6G试点，试什么？",
+      "url": "https://www.qstheory.cn/20261201/aec32429bb974bcea393d2764298217f/c.html",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "id": "acb16c72f9d10c68",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "中方决定将对49国单免政策延长至2028年12月31日",
+      "url": "http://world.people.com.cn/n1/2026/1201/c1002-40843819.html",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "id": "aecf89f88424a655",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "“中餐”申遗成功",
+      "url": "http://ent.people.com.cn/n1/2026/1201/c1012-40843823.html",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "id": "9a0a47aa2b8488fd",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
+      "url": "http://pic.people.com.cn/n1/2026/1201/c426981-40843927.html",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "id": "836e3d672ce2ce81",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "习近平接见中国记协第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表",
+      "url": "http://pic.people.com.cn/n1/2026/1201/c426981-40843921.html",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "id": "6a3bb5fe3377f762",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "推进创新合作 助力建设亚太共同体",
+      "url": "http://theory.people.com.cn/n1/2026/1201/c40531-40843477.html",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "id": "2b8b8fb476cb664e",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "专项资金不能“机动”",
+      "url": "http://fanfu.people.com.cn/n1/2026/1201/c64371-40843459.html",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "id": "dc0897a5f13f1862",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "把干部干事创业本领提上去",
+      "url": "http://dangjian.people.com.cn/n1/2026/1201/c117092-40843590.html",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "id": "77d4ac7aace8c83c",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "河南发布一批干部任前公示",
+      "url": "http://renshi.people.com.cn/n1/2026/1201/c139617-40843521.html",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "id": "6b014dfdab9c3a35",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "中央苏区是如何抓作风建设的",
+      "url": "http://cpc.people.com.cn/n1/2026/1201/c443712-40843530.html",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "id": "9445f6bfb072be04",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "中方坚决反对美方抹黑中国营商环境",
+      "url": "http://world.people.com.cn/n1/2026/1201/c1002-40843824.html",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "id": "fcaff938c2a90f30",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "外交部批驳日本长崎将把南京大屠杀改称“南京事件”",
+      "url": "http://world.people.com.cn/n1/2026/1201/c1002-40843820.html",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "id": "0e96493554ee4bdf",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "中国—东盟自贸区3.0版进入规则标准融合新阶段",
+      "url": "http://finance.people.com.cn/n1/2026/1201/c1004-40843821.html",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "id": "4caba780510262ec",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "中国空间站第十一批科学实验样品顺利返回并交付研究",
+      "url": "http://finance.people.com.cn/n1/2026/1201/c1004-40843826.html",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "id": "d0a072909583d582",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "我国到2030年将发布实施300项以上铁路技术标准",
+      "url": "http://finance.people.com.cn/n1/2026/1201/c1004-40843791.html",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "id": "0a0ee2d87d0626ba",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "涉玩具安全等 12月1日起一批国家标准开始实施",
+      "url": "http://finance.people.com.cn/n1/2026/1201/c1004-40843928.html",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "id": "f905fb020ce2846f",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "锂电池铁路运输新政发布 新能源产业再添新动力",
+      "url": "http://finance.people.com.cn/n1/2026/1201/c1004-40843623.html",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "id": "4bb40eb592f1db0c",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "时政",
+      "title": "理论｜“人工智能+消费”培育消费新增长点",
+      "url": "http://opinion.people.com.cn/n1/2026/1201/c461530-40843301.html",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "id": "edec6f9fd99d74a0",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "时政",
+      "title": "权威发布｜江河保护治理格局实现整体性重构",
+      "url": "http://politics.people.com.cn/n1/2026/1201/c461001-40843272.html",
+      "publishedDate": "2026-12-01"
     }
   ],
   "errors": []
