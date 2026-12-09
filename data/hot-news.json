@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T08:22:22.311Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T07:46:05.810Z",
   "sources": [
     {
       "id": "people",
@@ -15,364 +15,355 @@
   ],
   "items": [
     {
-      "id": "54c43a4278fd25e6",
+      "id": "6417a77bc3a1d550",
       "source": "people",
       "sourceName": "人民网",
       "topic": "时政",
-      "title": "金社平：百年变局中，“稳”是一种“硬通货”",
-      "url": "http://opinion.people.com.cn/n1/2026/1208/c461529-40847281.html",
-      "publishedDate": "2026-12-08"
+      "title": "深化反腐败国际合作",
+      "url": "http://opinion.people.com.cn/n1/2026/1209/c461530-40847959.html",
+      "publishedDate": "2026-12-09"
     },
     {
-      "id": "098cb0e3744095db",
+      "id": "b43f49ed3b65edde",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "习近平同冰岛总统托马斯多蒂尔就中冰建交55周年互致贺电",
-      "url": "https://www.qstheory.cn/20261208/88f4867ab8c14c67b55cc1377c0cef5d/c.html",
-      "publishedDate": "2026-12-08"
+      "title": "以习近平同志为核心的党中央引领“十五五”开局之年中国经济向新向优向好",
+      "url": "https://www.qstheory.cn/20261209/9b96fe7165ab47cea20b475c27173d03/c.html",
+      "publishedDate": "2026-12-09"
     },
     {
-      "id": "583c98d1d25a476a",
+      "id": "b6fb1f676e17c667",
       "source": "people",
       "sourceName": "人民网",
       "topic": "时政",
-      "title": "从中央政治局会议看2027年经济工作奋进方向",
-      "url": "http://politics.people.com.cn/n1/2026/1208/c461001-40847264.html",
-      "publishedDate": "2026-12-08"
+      "title": "习近平会见波兰总理图斯克",
+      "url": "http://politics.people.com.cn/n1/2026/1209/c1024-40847933.html",
+      "publishedDate": "2026-12-09"
     },
     {
-      "id": "9613cec14ab1d506",
+      "id": "6f909e46fdef5782",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "习近平总书记引领社会主义文艺繁荣发展纪实",
-      "url": "https://www.qstheory.cn/20261208/3e3bd8f9bd04410f8171c2ccee2dc94d/c.html",
-      "publishedDate": "2026-12-08"
+      "title": "构筑起新时代的文艺高峰",
+      "url": "https://www.qstheory.cn/20261209/c1e6121ed41e48f397cb07ccd3f35dcd/c.html",
+      "publishedDate": "2026-12-09"
     },
     {
-      "id": "7b3e54ac0676a4da",
+      "id": "208553c9ed7ef4a6",
       "source": "people",
       "sourceName": "人民网",
       "topic": "时政",
-      "title": "深植时代、扎根人民 总书记深情寄语文艺工作者",
-      "url": "http://politics.people.com.cn/n1/2026/1208/c461001-40847779.html",
-      "publishedDate": "2026-12-08"
+      "title": "\"坚定信心、攻坚克难,推动高质量发展行稳致远\"",
+      "url": "http://politics.people.com.cn/n1/2026/1209/c461001-40847934.html",
+      "publishedDate": "2026-12-09"
     },
     {
-      "id": "304582ca015c1cc4",
+      "id": "4461a58c8cb42d52",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "时政",
+      "title": "赵乐际将访问阿尔及利亚、印度尼西亚",
+      "url": "http://politics.people.com.cn/n1/2026/1209/c1024-40848417.html",
+      "publishedDate": "2026-12-09"
+    },
+    {
+      "id": "2f3ca581dc25d63c",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "习近平文化思想引领新时代文艺事业繁荣发展",
-      "url": "https://www.qstheory.cn/20261208/f941f36eac1e49df842848b88b35876c/c.html",
-      "publishedDate": "2026-12-08"
+      "title": "以科技创新拓展新质生产力发展广阔空间",
+      "url": "https://www.qstheory.cn/20261209/5a74679e56954e88a74c07e69f38a688/c.html",
+      "publishedDate": "2026-12-09"
     },
     {
-      "id": "0e7a1bfa4d4d57ac",
+      "id": "7d5aef056e1b2129",
       "source": "people",
       "sourceName": "人民网",
       "topic": "时政",
-      "title": "2026两岸企业家峰会年会召开 王沪宁致信祝贺",
-      "url": "http://politics.people.com.cn/n1/2026/1208/c1024-40847778.html",
-      "publishedDate": "2026-12-08"
+      "title": "韩正会见英国伦敦金融城市长马博睿",
+      "url": "http://politics.people.com.cn/n1/2026/1209/c1001-40848416.html",
+      "publishedDate": "2026-12-09"
     },
     {
-      "id": "4a673f6c89e8916f",
+      "id": "51f2b0e59191910a",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "两部门修订出台《全国社会保障基金境内投资管理办法》",
-      "url": "https://www.qstheory.cn/20261208/93dd24e9e7e24fb397a60707877b99d1/c.html",
-      "publishedDate": "2026-12-08"
+      "title": "用药“清单”一目了然 个人医保云功能上新",
+      "url": "https://www.qstheory.cn/20261209/aae8d11a159c4371849d5339ae44df41/c.html",
+      "publishedDate": "2026-12-09"
     },
     {
-      "id": "e62bb4d85cdfa963",
+      "id": "1193537425211902",
       "source": "people",
       "sourceName": "人民网",
       "topic": "时政",
-      "title": "高标准高质量做好党的二十一大代表选举工作",
-      "url": "http://opinion.people.com.cn/n1/2026/1208/c461529-40847280.html",
-      "publishedDate": "2026-12-08"
+      "title": "金社平:向\"新\"转型,为世界提供发展新范式",
+      "url": "http://opinion.people.com.cn/n1/2026/1209/c461529-40847937.html",
+      "publishedDate": "2026-12-09"
     },
     {
-      "id": "9e6f47dad277023a",
+      "id": "7bfb9e7e94a3c384",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "教育部部署做好2027届全国普通高校毕业生就业工作",
-      "url": "https://www.qstheory.cn/20261208/27330b8726a34da483dba41bec9cf1e3/c.html",
-      "publishedDate": "2026-12-08"
+      "title": "“入世”二十五年，与全球市场共成长",
+      "url": "https://www.qstheory.cn/20261209/6f2277acf7a84bc6bd5f03c4a2645b06/c.html",
+      "publishedDate": "2026-12-09"
     },
     {
-      "id": "44026c6088f65ec5",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "时政",
-      "title": "推进作风建设常态化长效化",
-      "url": "http://opinion.people.com.cn/n1/2026/1208/c461530-40847288.html",
-      "publishedDate": "2026-12-08"
-    },
-    {
-      "id": "2e5b476ff64713fb",
+      "id": "59c98403234dd512",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "第十六届中国航展在广东珠海开幕",
-      "url": "https://www.qstheory.cn/20261208/20f7fcd44bfe4ac5a0d5921ee011d0c1/c.html",
-      "publishedDate": "2026-12-08"
+      "title": "我国将出台超400项重点消费品国标",
+      "url": "https://www.qstheory.cn/20261209/1d02a411248540a0856d2296325cc06e/c.html",
+      "publishedDate": "2026-12-09"
     },
     {
-      "id": "7a8d40fcd8656610",
+      "id": "d1cd2f6867070d9e",
       "source": "people",
       "sourceName": "人民网",
-      "topic": "综合",
-      "title": "2026中国经济高频词",
-      "url": "http://finance.people.com.cn/n1/2026/1208/c1004-40847328.html",
-      "publishedDate": "2026-12-08"
+      "topic": "时政",
+      "title": "人民论坛|劣势、优势与胜势",
+      "url": "http://opinion.people.com.cn/n1/2026/1209/c461529-40847953.html",
+      "publishedDate": "2026-12-09"
     },
     {
-      "id": "687315fb7dc6b2f8",
+      "id": "94c03f9635eedaaa",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "医保个人账户跨省共济全面支持跨省就医购药使用",
-      "url": "https://www.qstheory.cn/20261208/98eaecaf63ae4a53bc0f906f2afcef4d/c.html",
-      "publishedDate": "2026-12-08"
+      "title": "国防部新闻发言人就近期涉军问题答记者问",
+      "url": "https://www.qstheory.cn/20261209/9160defeee2a4aa0b621ca3a2dda06f7/c.html",
+      "publishedDate": "2026-12-09"
     },
     {
-      "id": "29e1b9a2c05674bb",
+      "id": "f9b9e468d9126146",
       "source": "people",
       "sourceName": "人民网",
       "topic": "综合",
-      "title": "映照经济向新向优",
-      "url": "http://finance.people.com.cn/n1/2026/1208/c1004-40847329.html",
-      "publishedDate": "2026-12-08"
+      "title": "2026中国经济微镜头",
+      "url": "http://finance.people.com.cn/n1/2026/1209/c1004-40847970.html",
+      "publishedDate": "2026-12-09"
     },
     {
-      "id": "2dede1f992776cc6",
+      "id": "601714c2097c04b0",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "中德举行第九轮外交与安全战略对话",
-      "url": "https://www.qstheory.cn/20261208/282e674062204847947df006944eeada/c.html",
-      "publishedDate": "2026-12-08"
+      "title": "外交部：中方愿继续为建立无核武器世界作出不懈努力",
+      "url": "https://www.qstheory.cn/20261209/4566f158e0d845369613f9712ab74daf/c.html",
+      "publishedDate": "2026-12-09"
     },
     {
-      "id": "7f0577a48269c5f1",
+      "id": "73678ca1b71080a7",
       "source": "people",
       "sourceName": "人民网",
-      "topic": "时政",
-      "title": "以全面从严治党保障民政事业高质量发展",
-      "url": "http://politics.people.com.cn/n1/2026/1208/c461001-40847313.html",
-      "publishedDate": "2026-12-08"
+      "topic": "综合",
+      "title": "从万千气象中感悟发展信心和底气",
+      "url": "http://finance.people.com.cn/n1/2026/1209/c1004-40847971.html",
+      "publishedDate": "2026-12-09"
     },
     {
-      "id": "457fa55a8e6403b1",
+      "id": "1f7c7bea3a1b3f37",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "为什么要发展商业航天？",
-      "url": "https://www.qstheory.cn/20261208/452b5e0cab8b4ec9865857f7aebc0202/c.html",
-      "publishedDate": "2026-12-08"
+      "title": "着力营造良性竞争的市场秩序",
+      "url": "https://www.qstheory.cn/20261209/671d168e7c6f4eca8df7edc6de01e25d/c.html",
+      "publishedDate": "2026-12-09"
     },
     {
-      "id": "69aa8bfce95f04ca",
+      "id": "45560cbeabab53e1",
       "source": "people",
       "sourceName": "人民网",
-      "topic": "综合",
-      "title": "河南洛阳:古村老宅里的新光景",
-      "url": "http://henan.people.com.cn/n2/2026/1208/c351638-41772787.html",
-      "publishedDate": "2026-12-08"
+      "topic": "时政",
+      "title": "工业废渣铺进小区,谁之过?",
+      "url": "http://opinion.people.com.cn/n1/2026/1209/c436867-40848276.html",
+      "publishedDate": "2026-12-09"
     },
     {
-      "id": "11bc0920344dac76",
+      "id": "b0832ab2399c7dee",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "如何推动商业航天健康有序发展？",
-      "url": "https://www.qstheory.cn/20261208/7a8c63e19e8943f88534b75c275d217f/c.html",
-      "publishedDate": "2026-12-08"
+      "title": "同质化竞争在市场运行诸多环节呈现多样表现",
+      "url": "https://www.qstheory.cn/20261209/216822975642452593c116c5d08904f4/c.html",
+      "publishedDate": "2026-12-09"
     },
     {
-      "id": "20c6cc7e43f64f55",
+      "id": "5a8d62f59bc2255d",
       "source": "people",
       "sourceName": "人民网",
       "topic": "综合",
-      "title": "中国航展,从看飞机到看产业",
-      "url": "http://finance.people.com.cn/n1/2026/1208/c1004-40847324.html",
-      "publishedDate": "2026-12-08"
+      "title": "11月份我国CPI同比上涨0.6%",
+      "url": "http://finance.people.com.cn/n1/2026/1209/c1004-40848402.html",
+      "publishedDate": "2026-12-09"
     },
     {
-      "id": "378e2031d2783e88",
-      "source": "qiushi",
-      "sourceName": "求是网",
+      "id": "6705c998b175eaa8",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "\"入世\"25年,与全球市场共成长",
+      "url": "http://finance.people.com.cn/n1/2026/1209/c1004-40847973.html",
+      "publishedDate": "2026-12-09"
+    },
+    {
+      "id": "49d09d6e539c4686",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "强流重离子加速器装置通过国家验收",
+      "url": "http://finance.people.com.cn/n1/2026/1209/c1004-40848442.html",
+      "publishedDate": "2026-12-09"
+    },
+    {
+      "id": "7c19b00a39c15cfd",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "美国针对伊朗实施新制裁",
+      "url": "http://world.people.com.cn/n1/2026/1209/c1002-40847930.html",
+      "publishedDate": "2026-12-09"
+    },
+    {
+      "id": "eb4c1a6dd7b8934d",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "俄外交部强烈抗议日本计划在北海道部署导弹",
+      "url": "http://world.people.com.cn/n1/2026/1209/c1002-40847926.html",
+      "publishedDate": "2026-12-09"
+    },
+    {
+      "id": "2d3bdbe02d198e97",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "航天高新科技成果亮相中国航展",
+      "url": "http://pic.people.com.cn/n1/2026/1209/c1016-40848153.html",
+      "publishedDate": "2026-12-09"
+    },
+    {
+      "id": "955708bbd6aafb8c",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "行进中国｜发达，何以“发达”？",
+      "url": "http://yn.people.com.cn/n2/2026/1209/c378439-41773640.html",
+      "publishedDate": "2026-12-09"
+    },
+    {
+      "id": "63fdd2f1486b6ab1",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "广西柳江：民族音乐进课堂",
+      "url": "http://pic.people.com.cn/n1/2026/1209/c1016-40848209.html",
+      "publishedDate": "2026-12-09"
+    },
+    {
+      "id": "0f76bfe83c962ee2",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "成渝中线高铁成功引入重庆北站",
+      "url": "http://pic.people.com.cn/n1/2026/1209/c1016-40848258.html",
+      "publishedDate": "2026-12-09"
+    },
+    {
+      "id": "49d7a4bb4f7dbbd8",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "“鼓韵华章 山海和鸣”展览在西安开展",
+      "url": "http://pic.people.com.cn/n1/2026/1209/c1016-40848116.html",
+      "publishedDate": "2026-12-09"
+    },
+    {
+      "id": "143eaec84620073a",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "吉林：冰雪假期欢乐多",
+      "url": "http://jl.people.com.cn/n2/2026/1209/c349771-41773628.html",
+      "publishedDate": "2026-12-09"
+    },
+    {
+      "id": "cee0e386c44c1279",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "新质生产力赋能高质量发展路径探析",
+      "url": "http://theory.people.com.cn/n1/2026/1209/c40531-40848206.html",
+      "publishedDate": "2026-12-09"
+    },
+    {
+      "id": "0632a2ec2ff2007a",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "实事求是就是“最大的党性”",
+      "url": "http://dangjian.people.com.cn/n1/2026/1209/c117092-40848203.html",
+      "publishedDate": "2026-12-09"
+    },
+    {
+      "id": "c6cebe7602f0a88b",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "辽宁省管干部任前公示",
+      "url": "http://renshi.people.com.cn/n1/2026/1209/c139617-40848235.html",
+      "publishedDate": "2026-12-09"
+    },
+    {
+      "id": "f1e8996b5b5b237b",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "小切口入手护航革命老区振兴发展",
+      "url": "http://fanfu.people.com.cn/n1/2026/1209/c64371-40848113.html",
+      "publishedDate": "2026-12-09"
+    },
+    {
+      "id": "13d44fd4fc21d9c8",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "徐向前活用苏联军事小说",
+      "url": "http://cpc.people.com.cn/n1/2026/1209/c443712-40848210.html",
+      "publishedDate": "2026-12-09"
+    },
+    {
+      "id": "1b9b80f0b255a540",
+      "source": "people",
+      "sourceName": "人民网",
       "topic": "时政",
-      "title": "为什么说市场是最稀缺的资源？",
-      "url": "https://www.qstheory.cn/20261208/5230b1a584244a9daebf506f9c4726e0/c.html",
-      "publishedDate": "2026-12-08"
+      "title": "中俄举行战略安全磋商",
+      "url": "http://politics.people.com.cn/n1/2026/1209/c1001-40847942.html",
+      "publishedDate": "2026-12-09"
     },
     {
-      "id": "9815e6e8bb68460b",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "一条铁路,见证老挝五年之变",
-      "url": "http://world.people.com.cn/n1/2026/1208/c1002-40847301.html",
-      "publishedDate": "2026-12-08"
-    },
-    {
-      "id": "0d81e9a6e5a15e3f",
+      "id": "19399131bb7b728b",
       "source": "people",
       "sourceName": "人民网",
       "topic": "时政",
-      "title": "12306\"听劝\",一个勾选框照见服务理念升级",
-      "url": "http://opinion.people.com.cn/n1/2026/1208/c436867-40847443.html",
-      "publishedDate": "2026-12-08"
+      "title": "中俄蒙举行安全事务高级代表会晤",
+      "url": "http://politics.people.com.cn/n1/2026/1209/c1001-40847943.html",
+      "publishedDate": "2026-12-09"
     },
     {
-      "id": "dd8f62badfe2c377",
+      "id": "5b7c61bbe1761cb4",
       "source": "people",
       "sourceName": "人民网",
-      "topic": "综合",
-      "title": "前11个月我国货物贸易进出口增长20.8%",
-      "url": "http://finance.people.com.cn/n1/2026/1208/c1004-40847709.html",
-      "publishedDate": "2026-12-08"
-    },
-    {
-      "id": "c62eb815aecdfe1a",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "中方强调国际社会应同缅甸加强接触合作",
-      "url": "http://world.people.com.cn/n1/2026/1208/c1002-40847267.html",
-      "publishedDate": "2026-12-08"
-    },
-    {
-      "id": "a9783ca8642e1556",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "泽连斯基称英国将再向乌提供“风暴阴影”巡航导弹",
-      "url": "http://world.people.com.cn/n1/2026/1208/c1002-40847266.html",
-      "publishedDate": "2026-12-08"
-    },
-    {
-      "id": "a278fa20da001e4a",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "报告显示2025年全球军售收入创历史新高",
-      "url": "http://world.people.com.cn/n1/2026/1208/c1002-40847360.html",
-      "publishedDate": "2026-12-08"
-    },
-    {
-      "id": "b50681b79ef92088",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "行进中国｜风起大沙河",
-      "url": "http://js.people.com.cn/n2/2026/1208/c358232-41772611.html",
-      "publishedDate": "2026-12-08"
-    },
-    {
-      "id": "f16014a2875d1254",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "北京故宫角楼雪景美如画",
-      "url": "http://pic.people.com.cn/n1/2026/1208/c1016-40847717.html",
-      "publishedDate": "2026-12-08"
-    },
-    {
-      "id": "f0f78a799cd6bb5a",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "中国古代百戏文物展在国博展出",
-      "url": "http://pic.people.com.cn/n1/2026/1208/c1016-40847555.html",
-      "publishedDate": "2026-12-08"
-    },
-    {
-      "id": "66f2201fa2de6c6e",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "浙江温岭：收割连作晚稻",
-      "url": "http://pic.people.com.cn/n1/2026/1208/c1016-40847653.html",
-      "publishedDate": "2026-12-08"
-    },
-    {
-      "id": "cca513f84c7b910a",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "江苏常州：感受非遗魅力",
-      "url": "http://pic.people.com.cn/n1/2026/1208/c1016-40847549.html",
-      "publishedDate": "2026-12-08"
-    },
-    {
-      "id": "9c55030572a3372e",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "黑龙江的冬天，越冷越热闹！",
-      "url": "http://hlj.people.com.cn/n2/2026/1208/c220005-41773174.html",
-      "publishedDate": "2026-12-08"
-    },
-    {
-      "id": "a7d6c748a4360377",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "以高度自觉赢得管党治党历史主动",
-      "url": "http://theory.people.com.cn/n1/2026/1208/c40531-40847512.html",
-      "publishedDate": "2026-12-08"
-    },
-    {
-      "id": "ac92c13d9dbb3f35",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "看好村集体“钱袋子”",
-      "url": "http://fanfu.people.com.cn/n1/2026/1208/c64371-40847449.html",
-      "publishedDate": "2026-12-08"
-    },
-    {
-      "id": "f1e7ebe6e76de674",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "统筹规范督查检查考核",
-      "url": "http://dangjian.people.com.cn/n1/2026/1208/c117092-40847528.html",
-      "publishedDate": "2026-12-08"
-    },
-    {
-      "id": "f0582a54345c2763",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "宁夏发布干部任前公示",
-      "url": "http://renshi.people.com.cn/n1/2026/1208/c139617-40847544.html",
-      "publishedDate": "2026-12-08"
-    },
-    {
-      "id": "b060e903b53c0e45",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "见证革命斗志的半面红旗",
-      "url": "http://cpc.people.com.cn/n1/2026/1208/c443712-40847492.html",
-      "publishedDate": "2026-12-08"
-    },
-    {
-      "id": "e61dd5308905383b",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "《习近平谈治国理政》第五卷阿拉伯文版埃及推介会发言摘编",
-      "url": "http://world.people.com.cn/n1/2026/1208/c1002-40847307.html",
-      "publishedDate": "2026-12-08"
+      "topic": "时政",
+      "title": "何立峰会见美国默沙东公司董事会主席兼首席执行官戴福睿",
+      "url": "http://politics.people.com.cn/n1/2026/1209/c1001-40847945.html",
+      "publishedDate": "2026-12-09"
     }
   ],
   "errors": []
