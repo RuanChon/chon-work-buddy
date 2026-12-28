@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T02:41:29.777Z",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T03:00:31.370Z",
   "sources": [
     {
       "id": "people",
@@ -15,364 +15,319 @@
   ],
   "items": [
     {
-      "id": "9b387aa9860fa090",
+      "id": "cfe9bd4f40fdfb57",
       "source": "people",
       "sourceName": "人民网",
-      "topic": "综合",
-      "title": "破除卡点堵点，变潜力为势能",
-      "url": "http://finance.people.com.cn/n1/2026/1227/c1004-40858461.html",
-      "publishedDate": "2026-12-27"
+      "topic": "时政",
+      "title": "安徽创新发展四记",
+      "url": "http://politics.people.com.cn/n1/2026/1228/c461001-40858695.html",
+      "publishedDate": "2026-12-28"
     },
     {
-      "id": "6d1d54003ddd1d7f",
+      "id": "16a6da420cb4fd2b",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "习近平主席促进中外人民友好事业谱新篇",
-      "url": "https://www.qstheory.cn/20261227/48430617794c46a0afd74b3503c6fbee/c.html",
-      "publishedDate": "2026-12-27"
+      "title": "总书记的2026，一瞬一帧的印记",
+      "url": "https://www.qstheory.cn/20261228/bc56e662f33548b3bfd59abd4a8ce827/c.html",
+      "publishedDate": "2026-12-28"
     },
     {
-      "id": "2e69d94703777eb7",
+      "id": "ac4f98ea52927097",
       "source": "people",
       "sourceName": "人民网",
       "topic": "时政",
-      "title": "习近平2026外交足迹",
-      "url": "http://politics.people.com.cn/n1/2026/1227/c461001-40858614.html",
-      "publishedDate": "2026-12-27"
+      "title": "中央军委表彰全军装备保障先进单位和先进个人",
+      "url": "http://politics.people.com.cn/n1/2026/1228/c461001-40858694.html",
+      "publishedDate": "2026-12-28"
     },
     {
-      "id": "5fff7b3d6fe2bce9",
+      "id": "4fb1cdbca1af425a",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "相向而行 为世界能源格局注入稳定力量",
-      "url": "https://www.qstheory.cn/20261227/99825489a08d4216865be4f4e632d001/c.html",
-      "publishedDate": "2026-12-27"
+      "title": "引领创新 为世界经济开辟更广阔发展空间",
+      "url": "https://www.qstheory.cn/20261228/9e76121ee0984be5b3427c17cf822b63/c.html",
+      "publishedDate": "2026-12-28"
     },
     {
-      "id": "c1cd1c058bc713f0",
+      "id": "203a7314e375b448",
       "source": "people",
       "sourceName": "人民网",
       "topic": "时政",
-      "title": "用心用情守护灾区群众温暖过冬",
-      "url": "http://politics.people.com.cn/n1/2026/1227/c461001-40858616.html",
-      "publishedDate": "2026-12-27"
+      "title": "促进全球增长的中国主张",
+      "url": "http://opinion.people.com.cn/n1/2026/1228/c461530-40858722.html",
+      "publishedDate": "2026-12-28"
     },
     {
-      "id": "f8fd70b9673bdbc2",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "时政",
-      "title": "今日谈|以身作则 真抓实干",
-      "url": "http://opinion.people.com.cn/n1/2026/1227/c461529-40858464.html",
-      "publishedDate": "2026-12-27"
-    },
-    {
-      "id": "5c30b9bab8d381bf",
+      "id": "c2ee4ae19c854c96",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "护佑安宁，做世界和平的建设者",
-      "url": "https://www.qstheory.cn/20261227/bb00695297d543a2ac07b0f333fee0eb/c.html",
-      "publishedDate": "2026-12-27"
+      "title": "“促进民营经济健康发展、高质量发展”",
+      "url": "https://www.qstheory.cn/20261228/ed5926a7149a4aabbd43fad9a03664f7/c.html",
+      "publishedDate": "2026-12-28"
     },
     {
-      "id": "b204cc723851e3a6",
+      "id": "613aa3968b49b1a8",
       "source": "people",
       "sourceName": "人民网",
       "topic": "时政",
-      "title": "和音|护佑安宁,做世界和平的建设者",
-      "url": "http://opinion.people.com.cn/n1/2026/1227/c461529-40858472.html",
-      "publishedDate": "2026-12-27"
+      "title": "立己达人,赋能全球发展的合作力",
+      "url": "http://opinion.people.com.cn/n1/2026/1228/c461529-40858710.html",
+      "publishedDate": "2026-12-28"
     },
     {
-      "id": "0f7b37bfcfbdff60",
+      "id": "789ac6d07d2700cf",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "新时代推进城乡融合发展的理论创新",
-      "url": "https://www.qstheory.cn/20261227/0cb6a2ec8cef4238bd11f1c31c66ebc9/c.html",
-      "publishedDate": "2026-12-27"
+      "title": "把加强党性修养作为终身课题",
+      "url": "https://www.qstheory.cn/20261228/833c1a880d764be7ba60d84899e6c996/c.html",
+      "publishedDate": "2026-12-28"
     },
     {
-      "id": "90d0104a82f1fa0e",
+      "id": "3fb68549fdb17fae",
       "source": "people",
       "sourceName": "人民网",
       "topic": "时政",
-      "title": "四川加力夯实农业农村现代化基础",
-      "url": "http://politics.people.com.cn/n1/2026/1227/c461001-40858457.html",
-      "publishedDate": "2026-12-27"
+      "title": "政策问答·回应关切|哪些证书可享个税专项附加扣除",
+      "url": "http://politics.people.com.cn/n1/2026/1228/c461001-40858697.html",
+      "publishedDate": "2026-12-28"
     },
     {
-      "id": "786a4d5fa478a457",
+      "id": "322ed78474c09816",
       "source": "qiushi",
       "sourceName": "求是网",
       "topic": "时政",
-      "title": "内蒙古、福建、重庆、共青团中央组织开展多种形式宣讲活动",
-      "url": "https://www.qstheory.cn/20261227/39df98d3c9a64d60bd6599ec0d8cb6be/c.html",
-      "publishedDate": "2026-12-27"
+      "title": "什么是中国特色的社会帮扶？",
+      "url": "https://www.qstheory.cn/20261228/86ba5fbf821447fcb63358d24ca846e4/c.html",
+      "publishedDate": "2026-12-28"
     },
     {
-      "id": "8137157e73dc57c4",
+      "id": "6c4442ff3a93d401",
       "source": "people",
       "sourceName": "人民网",
       "topic": "时政",
-      "title": "山西浑源:化解\"登记难\" 安居又安心",
-      "url": "http://politics.people.com.cn/n1/2026/1227/c461001-40858460.html",
-      "publishedDate": "2026-12-27"
+      "title": "乡镇集市这个\"摊位\"不卖货,专解民忧",
+      "url": "http://politics.people.com.cn/n1/2026/1228/c461001-40858696.html",
+      "publishedDate": "2026-12-28"
     },
     {
-      "id": "420ee920f3038f3f",
-      "source": "qiushi",
-      "sourceName": "求是网",
-      "topic": "时政",
-      "title": "做好元旦春节期间正风肃纪工作 中纪委印发通知",
-      "url": "https://www.qstheory.cn/20261227/05a4cbb92e3f4701ac88d8472b0a8f89/c.html",
-      "publishedDate": "2026-12-27"
-    },
-    {
-      "id": "75006b1e6b2229f3",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "时政",
-      "title": "为健康中国建设贡献中医力量",
-      "url": "http://politics.people.com.cn/n1/2026/1227/c461001-40858459.html",
-      "publishedDate": "2026-12-27"
-    },
-    {
-      "id": "57acc20323563268",
-      "source": "qiushi",
-      "sourceName": "求是网",
-      "topic": "时政",
-      "title": "工业和信息化部：明年全力保持工业经济平稳增长",
-      "url": "https://www.qstheory.cn/20261227/807649adfd0244b19cf69a408c39ea45/c.html",
-      "publishedDate": "2026-12-27"
-    },
-    {
-      "id": "17897476b0846330",
+      "id": "552eb383ac5fc82e",
       "source": "people",
       "sourceName": "人民网",
       "topic": "社会",
-      "title": "京冀首条跨省域地铁开通试运营",
-      "url": "http://society.people.com.cn/n1/2026/1227/c1008-40858463.html",
-      "publishedDate": "2026-12-27"
+      "title": "上连党心,下接民心 我们的报道有了回音",
+      "url": "http://society.people.com.cn/n1/2026/1228/c1008-40858720.html",
+      "publishedDate": "2026-12-28"
     },
     {
-      "id": "ff56a59916786211",
-      "source": "qiushi",
-      "sourceName": "求是网",
+      "id": "426aa5e75008b635",
+      "source": "people",
+      "sourceName": "人民网",
       "topic": "时政",
-      "title": "到2030年工伤保险参保人数力争达3.45亿人",
-      "url": "https://www.qstheory.cn/20261227/1537938b3aae44c5a76d2db1a69ba6c1/c.html",
-      "publishedDate": "2026-12-27"
+      "title": "把更多实惠送到群众身边",
+      "url": "http://politics.people.com.cn/n1/2026/1228/c461001-40858738.html",
+      "publishedDate": "2026-12-28"
     },
     {
-      "id": "540c7493b52ea162",
+      "id": "803b939e9c359031",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "时政",
+      "title": "创新答卷写在科研一线",
+      "url": "http://politics.people.com.cn/n1/2026/1228/c461001-40858741.html",
+      "publishedDate": "2026-12-28"
+    },
+    {
+      "id": "b412898ba985e596",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "一辆\"三蹦子\",何以在欧洲扎根",
+      "url": "http://finance.people.com.cn/n1/2026/1228/c1004-40858699.html",
+      "publishedDate": "2026-12-28"
+    },
+    {
+      "id": "75ab27d7bb5152c4",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "权威论坛·年终报道|世界朝着多极化方向加速演进",
+      "url": "http://world.people.com.cn/n1/2026/1228/c1002-40858732.html",
+      "publishedDate": "2026-12-28"
+    },
+    {
+      "id": "de52abf2c3e305e5",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "时政",
+      "title": "把善意转化为善行",
+      "url": "http://opinion.people.com.cn/n1/2026/1228/c461529-40858716.html",
+      "publishedDate": "2026-12-28"
+    },
+    {
+      "id": "16a9d8dbdd01f4e9",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "特朗普称古巴拥有并正在生产导弹和无人机",
+      "url": "http://world.people.com.cn/n1/2026/1228/c1002-40858748.html",
+      "publishedDate": "2026-12-28"
+    },
+    {
+      "id": "c689dcb7fd412424",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "古巴国家主席：不希望但也不惧怕发生战争",
+      "url": "http://world.people.com.cn/n1/2026/1228/c1002-40858749.html",
+      "publishedDate": "2026-12-28"
+    },
+    {
+      "id": "4630804639174fba",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "加共体表示愿作为美国和古巴之间的沟通方",
+      "url": "http://world.people.com.cn/n1/2026/1228/c1002-40858750.html",
+      "publishedDate": "2026-12-28"
+    },
+    {
+      "id": "ee36cde4727299d6",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "塞尔维亚\"学生再次获胜\"公民团体宣布萨伊契奇赢得总统选举",
+      "url": "http://world.people.com.cn/n1/2026/1228/c1002-40858759.html",
+      "publishedDate": "2026-12-28"
+    },
+    {
+      "id": "faa88a459689d9ce",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "彰显中国魄力与智慧的全球治理倡议",
+      "url": "http://theory.people.com.cn/n1/2026/1228/c40531-40858853.html",
+      "publishedDate": "2026-12-28"
+    },
+    {
+      "id": "930b6b2f30629b8e",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "增强干部干事创业本领",
+      "url": "http://dangjian.people.com.cn/n1/2026/1228/c117092-40858900.html",
+      "publishedDate": "2026-12-28"
+    },
+    {
+      "id": "49186122187e15b9",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "上海长宁：“室组地”联动护民生",
+      "url": "http://fanfu.people.com.cn/n1/2026/1228/c64371-40858945.html",
+      "publishedDate": "2026-12-28"
+    },
+    {
+      "id": "a39c3f5706b21dc9",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "江苏启东规范强村公司运营管理",
+      "url": "http://fanfu.people.com.cn/n1/2026/1228/c64371-40858960.html",
+      "publishedDate": "2026-12-28"
+    },
+    {
+      "id": "ddac480f1dc3f191",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "数秒内，他选择与敌人同归于尽",
+      "url": "http://cpc.people.com.cn/n1/2026/1228/c443712-40858874.html",
+      "publishedDate": "2026-12-28"
+    },
+    {
+      "id": "7ce9e84cd72f2d4b",
       "source": "people",
       "sourceName": "人民网",
       "topic": "社会",
-      "title": "通勤线也是发展线",
-      "url": "http://society.people.com.cn/n1/2026/1227/c1008-40858465.html",
-      "publishedDate": "2026-12-27"
+      "title": "人工智能法草案提请全国人大常委会会议初次审议",
+      "url": "http://society.people.com.cn/n1/2026/1228/c1008-40859091.html",
+      "publishedDate": "2026-12-28"
     },
     {
-      "id": "64571ceb3b493390",
-      "source": "qiushi",
-      "sourceName": "求是网",
-      "topic": "时政",
-      "title": "到2030年全国居民健康素养水平力争提升到40%",
-      "url": "https://www.qstheory.cn/20261227/0d41ac815c074f34923a4241636cf9fb/c.html",
-      "publishedDate": "2026-12-27"
-    },
-    {
-      "id": "4e303e4295128e34",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "中国企业正在更广泛参与全球发展",
-      "url": "http://world.people.com.cn/n1/2026/1227/c1002-40858468.html",
-      "publishedDate": "2026-12-27"
-    },
-    {
-      "id": "db4a307152dc8fc1",
-      "source": "qiushi",
-      "sourceName": "求是网",
-      "topic": "时政",
-      "title": "我国现存最早的帛书回归祖国",
-      "url": "https://www.qstheory.cn/20261227/5ba70a63ec374c149d3021e888b2a189/c.html",
-      "publishedDate": "2026-12-27"
-    },
-    {
-      "id": "c5eed91134a1f75b",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "丹麦国防部:将组建新巡逻部队加强格陵兰岛防务",
-      "url": "http://world.people.com.cn/n1/2026/1227/c1002-40858486.html",
-      "publishedDate": "2026-12-27"
-    },
-    {
-      "id": "29171a4ce754bbbc",
-      "source": "qiushi",
-      "sourceName": "求是网",
-      "topic": "时政",
-      "title": "交通运输部台湾岛以东海域海上交通专项执法圆满结束",
-      "url": "https://www.qstheory.cn/20261227/fddd3715ebf445978d935aa326a19716/c.html",
-      "publishedDate": "2026-12-27"
-    },
-    {
-      "id": "56dbf52b0cc5f193",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "美联邦航空局对飞往迈阿密航班实施管制措施",
-      "url": "http://world.people.com.cn/n1/2026/1227/c1002-40858446.html",
-      "publishedDate": "2026-12-27"
-    },
-    {
-      "id": "820e85512fe7102d",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "俄媒称约20架美国军机向佛罗里达州集结",
-      "url": "http://world.people.com.cn/n1/2026/1227/c1002-40858449.html",
-      "publishedDate": "2026-12-27"
-    },
-    {
-      "id": "538cdeb90a783d58",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "日本多地大雪致大量航班取消和列车停运",
-      "url": "http://world.people.com.cn/n1/2026/1227/c1002-40858456.html",
-      "publishedDate": "2026-12-27"
-    },
-    {
-      "id": "6f805baeb8d08f0b",
+      "id": "f910f6fc66c984c8",
       "source": "people",
       "sourceName": "人民网",
       "topic": "社会",
-      "title": "全国大众冰雪季主会场首次设在广东",
-      "url": "http://society.people.com.cn/n1/2026/1227/c1008-40858455.html",
-      "publishedDate": "2026-12-27"
+      "title": "价格法修正草案提请审议",
+      "url": "http://society.people.com.cn/n1/2026/1228/c1008-40859087.html",
+      "publishedDate": "2026-12-28"
     },
     {
-      "id": "1c4eef859752ad27",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "长春冰雪新天地开门迎客",
-      "url": "http://jl.people.com.cn/n2/2026/1227/c349771-41790937.html",
-      "publishedDate": "2026-12-27"
-    },
-    {
-      "id": "61e066b307e6de43",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "加强党性分析 不断提纯党性",
-      "url": "http://theory.people.com.cn/n1/2026/1227/c40531-40858522.html",
-      "publishedDate": "2026-12-27"
-    },
-    {
-      "id": "86a249d85ac872a9",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "安徽芜湖鸠江区整治“三资”管理突出问题",
-      "url": "http://fanfu.people.com.cn/n1/2026/1227/c64371-40858538.html",
-      "publishedDate": "2026-12-27"
-    },
-    {
-      "id": "ca95d570b0ea185a",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "以精准适配推动“精准滴灌”",
-      "url": "http://fanfu.people.com.cn/n1/2026/1227/c64371-40858537.html",
-      "publishedDate": "2026-12-27"
-    },
-    {
-      "id": "350b32c61258bff0",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "下队“第一课”先学光辉战史",
-      "url": "http://cpc.people.com.cn/n1/2026/1227/c443712-40858521.html",
-      "publishedDate": "2026-12-27"
-    },
-    {
-      "id": "9867a16277d7d7fb",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "时政",
-      "title": "中纪委印发通知要求做好2027年元旦春节期间正风肃纪工作",
-      "url": "http://politics.people.com.cn/n1/2026/1227/c461001-40858474.html",
-      "publishedDate": "2026-12-27"
-    },
-    {
-      "id": "d3ea87767e836692",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "我国日均词元调用量超1200万亿",
-      "url": "http://finance.people.com.cn/n1/2026/1227/c1004-40858462.html",
-      "publishedDate": "2026-12-27"
-    },
-    {
-      "id": "ed6963a1cac8f8b7",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "明年，国家“钱袋子”这样为你花",
-      "url": "http://finance.people.com.cn/n1/2026/1227/c1004-40858447.html",
-      "publishedDate": "2026-12-27"
-    },
-    {
-      "id": "9bae709a49b996e6",
+      "id": "8ac969adf1229313",
       "source": "people",
       "sourceName": "人民网",
       "topic": "社会",
-      "title": "物业提质，让小区生活更舒心",
-      "url": "http://society.people.com.cn/n1/2026/1227/c1008-40858475.html",
-      "publishedDate": "2026-12-27"
+      "title": "我国拟修法保障高素质专业化教师队伍建设",
+      "url": "http://society.people.com.cn/n1/2026/1228/c1008-40859092.html",
+      "publishedDate": "2026-12-28"
     },
     {
-      "id": "9ecf513f826f1a36",
+      "id": "a89225c5b4ee9202",
       "source": "people",
       "sourceName": "人民网",
       "topic": "时政",
-      "title": "评论丨秉持开放精神，凝聚世界经济增长合力",
-      "url": "http://opinion.people.com.cn/n1/2026/1227/c461529-40858473.html",
-      "publishedDate": "2026-12-27"
+      "title": "努力让老年人的生活更加幸福美满",
+      "url": "http://politics.people.com.cn/n1/2026/1228/c461001-40858725.html",
+      "publishedDate": "2026-12-28"
     },
     {
-      "id": "ac48299e8e31d248",
+      "id": "1907182d739e01e0",
       "source": "people",
       "sourceName": "人民网",
       "topic": "综合",
-      "title": "我国成功发射吉利星座07组卫星",
-      "url": "http://finance.people.com.cn/n1/2026/1227/c1004-40858611.html",
-      "publishedDate": "2026-12-27"
+      "title": "前11月规上工业企业利润同比增14.8%",
+      "url": "http://finance.people.com.cn/n1/2026/1228/c1004-40858698.html",
+      "publishedDate": "2026-12-28"
     },
     {
-      "id": "caa8e373db407c48",
-      "source": "people",
-      "sourceName": "人民网",
-      "topic": "综合",
-      "title": "从“0”到“1”把“1”拉长让科技成果转好更用好",
-      "url": "http://finance.people.com.cn/n1/2026/1227/c1004-40858466.html",
-      "publishedDate": "2026-12-27"
-    },
-    {
-      "id": "8eec7c66e5017007",
+      "id": "c1021a2cc86234b2",
       "source": "people",
       "sourceName": "人民网",
       "topic": "社会",
-      "title": "女性新就业群体的温暖“娘家”",
-      "url": "http://society.people.com.cn/n1/2026/1227/c1008-40858476.html",
-      "publishedDate": "2026-12-27"
+      "title": "出入境证件“全程网办”政策实施范围进一步扩大",
+      "url": "http://society.people.com.cn/n1/2026/1228/c1008-40859084.html",
+      "publishedDate": "2026-12-28"
+    },
+    {
+      "id": "3b68a634a5303632",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "综合",
+      "title": "京沪高铁首次开行一站直达列车",
+      "url": "http://finance.people.com.cn/n1/2026/1228/c1004-40859037.html",
+      "publishedDate": "2026-12-28"
+    },
+    {
+      "id": "c7706af404622147",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "时政",
+      "title": "理论｜把加强党性修养作为终身课题",
+      "url": "http://opinion.people.com.cn/n1/2026/1228/c461530-40858723.html",
+      "publishedDate": "2026-12-28"
+    },
+    {
+      "id": "b3fc791dfe949653",
+      "source": "people",
+      "sourceName": "人民网",
+      "topic": "时政",
+      "title": "评论｜感悟地瓜“长”出的方法论",
+      "url": "http://opinion.people.com.cn/n1/2026/1228/c461529-40858713.html",
+      "publishedDate": "2026-12-28"
     }
   ],
   "errors": []
